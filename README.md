@@ -18,8 +18,16 @@ the paper's published Source Data.
 
 - Both device models fitted to the published measurements (R² ≈ 0.96–0.98).
 - Hénon-map time-series prediction with the rebuilt reservoir.
-- 5-class ECG classification on the MIT-BIH Arrhythmia Database at about 95 %, against 99 %
-  reported in the paper.
+- 5-class ECG classification on the MIT-BIH Arrhythmia Database (mean ± SD over 5 runs). The result depends
+  strongly on which heartbeats are selected:
+
+  | Heartbeat selection | Accuracy |
+  |---|---|
+  | Drawn at random, as the paper describes (rebuild) | 75.7 ± 2.5 % |
+  | Reconstructed from the paper's own example beats (rebuild, 4 devices) | 94.6 ± 1.8 % |
+  | Reported in the paper (4 devices) | 99.0 % |
+
+  The last few points between the rebuild and the paper remain unexplained.
 
 ## In this repository
 
